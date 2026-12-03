@@ -18,7 +18,7 @@
 
 ## PROCEDURE:
 ###  Configuration diagram
-###  Assume scale 1:10
+###  Assume scale 1:1
 ###  1. Draw a horizontal line and locate C 
 ###  2. At C, draw CB of length 20 mm inclined at 120
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A. Join BA to complete the configuration diagram 
